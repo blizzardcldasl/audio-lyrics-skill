@@ -1,0 +1,17 @@
+# Virtualenv created by scripts/setup.sh
+.venv/
+
+# Packaging output
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Transcription output, if anyone runs the tool inside the repo
+*.lrc
+*.srt
+!references/*.md
